@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Porn Scenes Bookmarks</title>
+    <script defer src="./js/bootstrap.bundle.min.js"></script>
+    <script defer src="./js/script.js"></script>
+    <link rel="stylesheet" href="./css/bootstrap.min.css">
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+    <nav class="bg-warning d-flex flex-column p-4">
+        <div class="logo-search-box d-flex justify-content-between p-4">
+            <h1 class="fs-1 fw-bold"><span class="bg-dark text-warning px-3 py-2 rounded-4">Porn</span> Scenes Bookmarks</h1>
+            <div class="search-box d-flex align-items-center gap-1">
+                <div class="logo-box btn btn-dark p-2 me-2"><svg class="text-warning" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--!Font Awesome Free v7.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2026 Fonticons, Inc.--><path d="M416 208c0 45.9-14.9 88.3-40 122.7L502.6 457.4c12.5 12.5 12.5 32.8 0 45.3s-32.8 12.5-45.3 0L330.7 376C296.3 401.1 253.9 416 208 416 93.1 416 0 322.9 0 208S93.1 0 208 0 416 93.1 416 208zM208 352a144 144 0 1 0 0-288 144 144 0 1 0 0 288z"/></svg></div>
+                <div class="search-inp-container">
+                    <input class="form-control border-2 border-dark bg-transparent" type="search" name="search" id="search-inp">
+                    <select id="category-search">
+                        <option value="Porn-Star">Porn-Star</option>
+                        <option value="Movie Name">Movie Name</option>
+                        <option value="Scene Type">Scene Type</option>
+                    </select>
+                </div>
+            </div>
+        </div>
+        <div class="inputs-box container-lg bg-dark text-warning p-4 rounded-4">
+            <form action="" class="row">
+                <div class="pornstar-box col-lg-4 row justify-content-between px-4">
+                    <label class="form-label fs-5 col-12" for="pornstar">Porn-Star Name</label>
+                    <input class="form-control text-warning border-warning bg-dark col-12" list="pornstar-list" name="browser" id="pornstar">
+                    <datalist id="pornstar-list">
+                    </datalist>
+                    <div class="add-pornstar btn btn-outline-warning mt-4 col-5">Add a Porn-star</div>
+                    <div class="add-pornstar btn btn-outline-warning mt-4 col-5">Delete a Porn-star</div>
+                    <div class="pornstars-names">
+                        <div class="ps-box">
+                            <p>Ahmed Salah</p>
+                            <div class="btn text-warning p-0">x</div>
+                        </div>
+                        <div class="ps-box">
+                            <p>Karlee Grey</p>
+                            <div class="btn text-warning p-0">x</div>
+                        </div>
+                        <div class="ps-box">
+                            <p>Luna Star</p>
+                            <div class="btn text-warning p-0">x</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="movie-box col-lg-4 px-4">
+                    <label class="form-label fs-5" for="porn-movie">Porn Movie Name</label>
+                    <input class="form-control text-warning border-warning bg-dark" list="porn-movie-list" name="browser" id="porn-movie">
+                </div>
+                <div class="scene-timing-box col-lg-4 row px-4">
+                    <div class="col-lg-12">
+                        <label class="form-label fs-5" for="time">Time ( hour : minute : second )</label>
+                        <input class="form-control text-warning border-warning bg-dark" type="number" name="time" id="time">
+                    </div>
+                </div>
+                <div class="scene-type-box col-lg-12 row justify-content-between px-4 pt-4">
+                    <label class="form-label fs-5 col-12" for="scene-type">Scene Type</label>
+                    <input class="form-control text-warning border-warning bg-dark col-12" list="scene-type-list" name="browser" id="scene-type">
+                    <datalist id="scene-type-list">
+                    </datalist>
+                    <div class="add-scene-type btn btn-outline-warning mt-4 col-5">Add a Scene Type</div>
+                    <div class="add-scene-type btn btn-outline-warning mt-4 col-5">Delete a Scene Type</div>
+                    <div class="scenes-box mt-2">
+                        <div class="scene-box">
+                            <p>Ahmed Salah</p>
+                            <div class="btn text-warning p-0">x</div>
+                        </div>
+                        <div class="scene-box">
+                            <p>Karlee Grey</p>
+                            <div class="btn text-warning p-0">x</div>
+                        </div>
+                        <div class="scene-box">
+                            <p>Luna Star</p>
+                            <div class="btn text-warning p-0">x</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="img-box col-lg-12 row justify-content-between px-4 pt-4">
+                    <label class="form-label fs-5 col-12" for="scene-type">Scene Type</label>
+                    <input type="file" class="form-control text-warning border-warning bg-dark col-12" id="img-inp">
+                </div>
+                <div class="btns-box col-lg-12 row mt-5 justify-content-center p-0">
+                    <div class="add-delete col-8 row">
+                        <div class="btn-box p-2"><div class="btn btn-outline-warning w-100">Add</div></div>
+                        <div class="btn-box p-2 col-6"><div class="btn btn-outline-success w-100">Save Data</div></div>
+                        <div class="btn-box p-2 col-6"><div class="btn btn-outline-danger w-100">Delete Data</div></div>
+                    </div>
+                </div>
+            </form>
+        </div>
+    </nav>
+</body>
+</html>

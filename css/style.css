@@ -1,0 +1,125 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    svg{
+        width: 20px;
+        fill: rgb(255, 193, 7);
+    }
+}
+
+
+nav{
+    .logo-search-box{
+        .search-box{
+            width: 25%;
+            .logo-box{
+            }
+            .search-inp-container{
+                position: relative;
+                width: 100%;
+                #search-inp-container{
+
+                }
+                #category-search{
+                    background-color: transparent;
+                    color: rgb(33, 37, 41);
+                    border: 2px solid rgb(33, 37, 41);
+                    font-size: 18px;
+                    font-weight: 500;
+                    position: absolute; top: 0; right: 0;
+                    width: 130px;
+                    height: 100%;
+                }
+            }
+        }
+    }
+    .inputs-box{
+        form{
+            .pornstar-box{
+                .pornstars-names{
+                    background-color: rgb(54, 60, 66);
+                    margin-top: 10px;
+                    padding: 5px;
+                    .ps-box{
+                        display: flex;
+                        justify-content: space-between;
+                        margin-top: 5px;
+                        padding: 5px;
+                        height: 50px;
+                        &:hover{
+                            background-color: rgb(255, 193, 7);
+                            color: rgb(33, 37, 41);
+                            font-weight: bold;
+                            div{
+                                color: rgb(33, 37, 41) !important;
+                            }
+                        }
+                        p{
+                            height: fit-content;
+                            width: fit-content;
+                            padding: 0;
+                            margin: 0;
+                        }
+                            div{
+                                height: 100%;
+                                width: 30px;
+                                display: flex;
+                                justify-content: center;
+                                align-items: center;
+                                transition: 0.25s;
+                                &:hover{
+                                    font-size: 30px;
+                                }
+                            }
+                    }
+                }
+            }
+            .scene-type-box{
+                .scenes-box{
+                    background-color: rgb(54, 60, 66);
+                    width: 75%;
+                    margin: auto;
+                    .scene-box{
+                            display: flex;
+                            justify-content: space-between;
+                            margin-top: 5px;
+                            padding: 5px;
+                            height: 50px;
+                            &:hover{
+                                background-color: rgb(255, 193, 7);
+                                color: rgb(33, 37, 41);
+                                font-weight: bold;
+                                div{
+                                    color: rgb(33, 37, 41) !important;
+                                }
+                            }
+                            p{
+                                height: fit-content;
+                                width: fit-content;
+                                padding: 0;
+                                margin: 0;
+                            }
+                            div{
+                                height: 100%;
+                                width: 30px;
+                                display: flex;
+                                justify-content: center;
+                                align-items: center;
+                                transition: 0.25s;
+                                &:hover{
+                                    font-size: 30px;
+                                }
+                            }
+                        }
+                }
+            }
+        }
+    }
+    /* for all inputs in the box */
+    .form-control{
+        &:focus{
+            outline: 5px solid rgb(255, 193, 7) !important;
+        }
+    }
+}
