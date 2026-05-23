@@ -75,6 +75,15 @@ nav{
                     }
                 }
             }
+            .scene-timing-box{
+                div{
+                    label{
+                        span{
+                            font-weight: 100;
+                        }
+                    }
+                }
+            }
             .scene-type-box{
                 .scenes-box{
                     background-color: rgb(54, 60, 66);

@@ -15,8 +15,8 @@
         <div class="logo-search-box d-flex justify-content-between p-4">
             <h1 class="fs-1 fw-bold"><span class="bg-dark text-warning px-3 py-2 rounded-4">Porn</span> Scenes Bookmarks</h1>
             <div class="search-box d-flex align-items-center gap-1">
-                <div class="logo-box btn btn-dark p-2 me-2"><svg class="text-warning" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--!Font Awesome Free v7.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2026 Fonticons, Inc.--><path d="M416 208c0 45.9-14.9 88.3-40 122.7L502.6 457.4c12.5 12.5 12.5 32.8 0 45.3s-32.8 12.5-45.3 0L330.7 376C296.3 401.1 253.9 416 208 416 93.1 416 0 322.9 0 208S93.1 0 208 0 416 93.1 416 208zM208 352a144 144 0 1 0 0-288 144 144 0 1 0 0 288z"/></svg></div>
-                <div class="search-inp-container">
+                <div class="logo-box btn btn-dark p-2 me-2" id="search-btn"><svg class="text-warning" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--!Font Awesome Free v7.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2026 Fonticons, Inc.--><path d="M416 208c0 45.9-14.9 88.3-40 122.7L502.6 457.4c12.5 12.5 12.5 32.8 0 45.3s-32.8 12.5-45.3 0L330.7 376C296.3 401.1 253.9 416 208 416 93.1 416 0 322.9 0 208S93.1 0 208 0 416 93.1 416 208zM208 352a144 144 0 1 0 0-288 144 144 0 1 0 0 288z"/></svg></div>
+                <div class="search-inp-container" id="search-inp-container">
                     <input class="form-control border-2 border-dark bg-transparent" type="search" name="search" id="search-inp">
                     <select id="category-search">
                         <option value="Porn-Star">Porn-Star</option>
@@ -28,14 +28,14 @@
         </div>
         <div class="inputs-box container-lg bg-dark text-warning p-4 rounded-4">
             <form action="" class="row">
-                <div class="pornstar-box col-lg-4 row justify-content-between px-4">
-                    <label class="form-label fs-5 col-12" for="pornstar">Porn-Star Name</label>
-                    <input class="form-control text-warning border-warning bg-dark col-12" list="pornstar-list" name="browser" id="pornstar">
+                <div id="pornstar-box" class="pornstar-box col-lg-4 row justify-content-between px-4">
+                    <label id="pornstar-label" class="form-label fs-5 col-12" for="pornstar">Porn-Star Name</label>
+                    <input class="form-control text-warning border-warning bg-dark col-12" list="pornstar-list" name="browser" id="pornstar-inp">
                     <datalist id="pornstar-list">
                     </datalist>
-                    <div class="add-pornstar btn btn-outline-warning mt-4 col-5">Add a Porn-star</div>
-                    <div class="add-pornstar btn btn-outline-warning mt-4 col-5">Delete a Porn-star</div>
-                    <div class="pornstars-names">
+                    <div id="add-ps-btn" class="add-pornstar btn btn-outline-warning mt-4 col-5">Add a Porn-star</div>
+                    <div id="remove-ps-btn" class="add-pornstar btn btn-outline-warning mt-4 col-5">Remove a Porn-star</div>
+                    <div class="pornstars-names" id="ps-names-temp">
                         <div class="ps-box">
                             <p>Ahmed Salah</p>
                             <div class="btn text-warning p-0">x</div>
@@ -50,47 +50,47 @@
                         </div>
                     </div>
                 </div>
-                <div class="movie-box col-lg-4 px-4">
-                    <label class="form-label fs-5" for="porn-movie">Porn Movie Name</label>
-                    <input class="form-control text-warning border-warning bg-dark" list="porn-movie-list" name="browser" id="porn-movie">
+                <div id="movie-box" class="movie-box col-lg-4 px-4">
+                    <label id="porn-movie-label" class="form-label fs-5" for="porn-movie">Porn Movie Name</label>
+                    <input id="porn-movie-inp" class="form-control text-warning border-warning bg-dark" list="porn-movie-list" name="browser">
                 </div>
-                <div class="scene-timing-box col-lg-4 row px-4">
+                <div id="scene-timing-box" class="scene-timing-box col-lg-4 row px-4">
                     <div class="col-lg-12">
-                        <label class="form-label fs-5" for="time">Time ( hour : minute : second )</label>
-                        <input class="form-control text-warning border-warning bg-dark" type="number" name="time" id="time">
+                        <label id="time-label" class="form-label fs-5" for="time">Time <span>( hour : minute : second )</span></label>
+                        <input id="time-inp" class="form-control text-warning border-warning bg-dark" type="number" name="time">
                     </div>
                 </div>
-                <div class="scene-type-box col-lg-12 row justify-content-between px-4 pt-4">
-                    <label class="form-label fs-5 col-12" for="scene-type">Scene Type</label>
-                    <input class="form-control text-warning border-warning bg-dark col-12" list="scene-type-list" name="browser" id="scene-type">
+                <div id="scene-type-box" class="scene-type-box col-lg-12 row justify-content-between px-4 pt-4">
+                    <label id="scene-type-label" class="form-label fs-5 col-12" for="scene-type">Scene Type</label>
+                    <input id="scene-type-inp" class="form-control text-warning border-warning bg-dark col-12" list="scene-type-list" name="browser">
                     <datalist id="scene-type-list">
                     </datalist>
-                    <div class="add-scene-type btn btn-outline-warning mt-4 col-5">Add a Scene Type</div>
-                    <div class="add-scene-type btn btn-outline-warning mt-4 col-5">Delete a Scene Type</div>
-                    <div class="scenes-box mt-2">
+                    <div id="scene-add-btn" class="add-scene-type btn btn-outline-warning mt-4 col-5">Add a Scene Type</div>
+                    <div id="scene-remove-btn" class="add-scene-type btn btn-outline-warning mt-4 col-5">Remove a Scene Type</div>
+                    <div id="scene-type-temp" class="scenes-box mt-2">
                         <div class="scene-box">
-                            <p>Ahmed Salah</p>
+                            <p>Blowjob</p>
                             <div class="btn text-warning p-0">x</div>
                         </div>
                         <div class="scene-box">
-                            <p>Karlee Grey</p>
+                            <p>Prone Bone</p>
                             <div class="btn text-warning p-0">x</div>
                         </div>
                         <div class="scene-box">
-                            <p>Luna Star</p>
+                            <p>Lotus</p>
                             <div class="btn text-warning p-0">x</div>
                         </div>
                     </div>
                 </div>
-                <div class="img-box col-lg-12 row justify-content-between px-4 pt-4">
-                    <label class="form-label fs-5 col-12" for="scene-type">Scene Type</label>
-                    <input type="file" class="form-control text-warning border-warning bg-dark col-12" id="img-inp">
+                <div id="img-box" class="img-box col-lg-12 row justify-content-between px-4 pt-4">
+                    <label id="img-label" class="form-label fs-5 col-12" for="img-inp">Scene Image (if available)</label>
+                    <input id="img-inp" type="file" class="form-control text-warning border-warning bg-dark col-12">
                 </div>
                 <div class="btns-box col-lg-12 row mt-5 justify-content-center p-0">
-                    <div class="add-delete col-8 row">
-                        <div class="btn-box p-2"><div class="btn btn-outline-warning w-100">Add</div></div>
-                        <div class="btn-box p-2 col-6"><div class="btn btn-outline-success w-100">Save Data</div></div>
-                        <div class="btn-box p-2 col-6"><div class="btn btn-outline-danger w-100">Delete Data</div></div>
+                    <div class="col-8 row">
+                        <div id="add-scene-btn" class="btn-box p-2"><div class="btn btn-outline-warning w-100">Add</div></div>
+                        <div id="save-data-btn" class="btn-box p-2 col-6"><div class="btn btn-outline-success w-100">Save Data</div></div>
+                        <div id="delete-data-btn" class="btn-box p-2 col-6"><div class="btn btn-outline-danger w-100">Delete Data</div></div>
                     </div>
                 </div>
             </form>
@@ -103,17 +103,20 @@
                     <h1 class="text-light border-2 border-bottom text-center pb-2">BLOWJOB</h1>
                 </div>
                 <div class="col-12 col-md-6 col-lg-4 col-xl-3 p-2">
-                    <div class="inner d-flex flex-column card p-2">
-                        <div class="img-box bg-danger h-50 w-100 overflow-hidden">
+                    <div class="inner d-flex flex-column card p-2 bg-danger">
+                        <div class="img-box h-50 w-100 overflow-hidden">
                             <img class="w-100" src="./images/No_Image_Available.jpg" alt="" width="350">
                         </div>
                         <div class="scene-info-box bg-dark text-light p-2">
                             <h4 class="text-warning">Movie Name</h4>
                             <h5>Fucking in bedroom</h5>
+                            <input class="form-control d-none" type="text" name="movie-name-edit" id="movie-name-edit">
                             <h4 class="text-warning">Porn-stars</h4>
                             <h5>Ahmed Salah, Karlee Grey</h5>
+                            <input class="form-control d-none" type="text" name="porn-star-edit" id="porn-star-edit">
                             <h5 class="text-warning">Time</h5>
                             <h6>00:10:15</h6>
+                            <input class="form-control d-none" type="number" name="time-edit" id="time-edit">
                         </div>
                         <div class="buttons-box bg-black p-3 row w-100 m-auto">
                             <div class="button-container col-lg-6">
@@ -122,166 +125,8 @@
                             <div class="button-container col-lg-6">
                                 <div class="btn btn-outline-danger col-12">Delete</div>
                             </div>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-12 col-md-6 col-lg-4 col-xl-3 p-2">
-                    <div class="inner d-flex flex-column card p-2">
-                        <div class="img-box bg-danger h-50 w-100 overflow-hidden">
-                            <img class="w-100" src="./images/No_Image_Available.jpg" alt="" width="350">
-                        </div>
-                        <div class="scene-info-box bg-dark text-light p-2">
-                            <h4 class="text-warning">Movie Name</h4>
-                            <h5>Fucking in bedroom</h5>
-                            <h4 class="text-warning">Porn-stars</h4>
-                            <h5>Ahmed Salah, Karlee Grey</h5>
-                            <h5 class="text-warning">Time</h5>
-                            <h6>00:10:15</h6>
-                        </div>
-                        <div class="buttons-box bg-black p-3 row w-100 m-auto">
-                            <div class="button-container col-lg-6">
-                                <div class="btn btn-outline-warning col-12">Edit</div>
-                            </div>
-                            <div class="button-container col-lg-6">
-                                <div class="btn btn-outline-danger col-12">Delete</div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-12 col-md-6 col-lg-4 col-xl-3 p-2">
-                    <div class="inner d-flex flex-column card p-2">
-                        <div class="img-box bg-danger h-50 w-100 overflow-hidden">
-                            <img class="w-100" src="./images/No_Image_Available.jpg" alt="" width="350">
-                        </div>
-                        <div class="scene-info-box bg-dark text-light p-2">
-                            <h4 class="text-warning">Movie Name</h4>
-                            <h5>Fucking in bedroom</h5>
-                            <h4 class="text-warning">Porn-stars</h4>
-                            <h5>Ahmed Salah, Karlee Grey</h5>
-                            <h5 class="text-warning">Time</h5>
-                            <h6>00:10:15</h6>
-                        </div>
-                        <div class="buttons-box bg-black p-3 row w-100 m-auto">
-                            <div class="button-container col-lg-6">
-                                <div class="btn btn-outline-warning col-12">Edit</div>
-                            </div>
-                            <div class="button-container col-lg-6">
-                                <div class="btn btn-outline-danger col-12">Delete</div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-12 col-md-6 col-lg-4 col-xl-3 p-2">
-                    <div class="inner d-flex flex-column card p-2">
-                        <div class="img-box bg-danger h-50 w-100 overflow-hidden">
-                            <img class="w-100" src="./images/No_Image_Available.jpg" alt="" width="350">
-                        </div>
-                        <div class="scene-info-box bg-dark text-light p-2">
-                            <h4 class="text-warning">Movie Name</h4>
-                            <h5>Fucking in bedroom</h5>
-                            <h4 class="text-warning">Porn-stars</h4>
-                            <h5>Ahmed Salah, Karlee Grey</h5>
-                            <h5 class="text-warning">Time</h5>
-                            <h6>00:10:15</h6>
-                        </div>
-                        <div class="buttons-box bg-black p-3 row w-100 m-auto">
-                            <div class="button-container col-lg-6">
-                                <div class="btn btn-outline-warning col-12">Edit</div>
-                            </div>
-                            <div class="button-container col-lg-6">
-                                <div class="btn btn-outline-danger col-12">Delete</div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-12 col-md-6 col-lg-4 col-xl-3 p-2">
-                    <div class="inner d-flex flex-column card p-2">
-                        <div class="img-box bg-danger h-50 w-100 overflow-hidden">
-                            <img class="w-100" src="./images/No_Image_Available.jpg" alt="" width="350">
-                        </div>
-                        <div class="scene-info-box bg-dark text-light p-2">
-                            <h4 class="text-warning">Movie Name</h4>
-                            <h5>Fucking in bedroom</h5>
-                            <h4 class="text-warning">Porn-stars</h4>
-                            <h5>Ahmed Salah, Karlee Grey</h5>
-                            <h5 class="text-warning">Time</h5>
-                            <h6>00:10:15</h6>
-                        </div>
-                        <div class="buttons-box bg-black p-3 row w-100 m-auto">
-                            <div class="button-container col-lg-6">
-                                <div class="btn btn-outline-warning col-12">Edit</div>
-                            </div>
-                            <div class="button-container col-lg-6">
-                                <div class="btn btn-outline-danger col-12">Delete</div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-12 col-md-6 col-lg-4 col-xl-3 p-2">
-                    <div class="inner d-flex flex-column card p-2">
-                        <div class="img-box bg-danger h-50 w-100 overflow-hidden">
-                            <img class="w-100" src="./images/No_Image_Available.jpg" alt="" width="350">
-                        </div>
-                        <div class="scene-info-box bg-dark text-light p-2">
-                            <h4 class="text-warning">Movie Name</h4>
-                            <h5>Fucking in bedroom</h5>
-                            <h4 class="text-warning">Porn-stars</h4>
-                            <h5>Ahmed Salah, Karlee Grey</h5>
-                            <h5 class="text-warning">Time</h5>
-                            <h6>00:10:15</h6>
-                        </div>
-                        <div class="buttons-box bg-black p-3 row w-100 m-auto">
-                            <div class="button-container col-lg-6">
-                                <div class="btn btn-outline-warning col-12">Edit</div>
-                            </div>
-                            <div class="button-container col-lg-6">
-                                <div class="btn btn-outline-danger col-12">Delete</div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-12 col-md-6 col-lg-4 col-xl-3 p-2">
-                    <div class="inner d-flex flex-column card p-2">
-                        <div class="img-box bg-danger h-50 w-100 overflow-hidden">
-                            <img class="w-100" src="./images/No_Image_Available.jpg" alt="" width="350">
-                        </div>
-                        <div class="scene-info-box bg-dark text-light p-2">
-                            <h4 class="text-warning">Movie Name</h4>
-                            <h5>Fucking in bedroom</h5>
-                            <h4 class="text-warning">Porn-stars</h4>
-                            <h5>Ahmed Salah, Karlee Grey</h5>
-                            <h5 class="text-warning">Time</h5>
-                            <h6>00:10:15</h6>
-                        </div>
-                        <div class="buttons-box bg-black p-3 row w-100 m-auto">
-                            <div class="button-container col-lg-6">
-                                <div class="btn btn-outline-warning col-12">Edit</div>
-                            </div>
-                            <div class="button-container col-lg-6">
-                                <div class="btn btn-outline-danger col-12">Delete</div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-12 col-md-6 col-lg-4 col-xl-3 p-2">
-                    <div class="inner d-flex flex-column card p-2">
-                        <div class="img-box bg-danger h-50 w-100 overflow-hidden">
-                            <img class="w-100" src="./images/No_Image_Available.jpg" alt="" width="350">
-                        </div>
-                        <div class="scene-info-box bg-dark text-light p-2">
-                            <h4 class="text-warning">Movie Name</h4>
-                            <h5>Fucking in bedroom</h5>
-                            <h4 class="text-warning">Porn-stars</h4>
-                            <h5>Ahmed Salah, Karlee Grey</h5>
-                            <h5 class="text-warning">Time</h5>
-                            <h6>00:10:15</h6>
-                        </div>
-                        <div class="buttons-box bg-black p-3 row w-100 m-auto">
-                            <div class="button-container col-lg-6">
-                                <div class="btn btn-outline-warning col-12">Edit</div>
-                            </div>
-                            <div class="button-container col-lg-6">
-                                <div class="btn btn-outline-danger col-12">Delete</div>
+                            <div class="button-container col-lg-12">
+                                <div class="btn btn-outline-warning col-12 mt-2 d-none">Cancel</div>
                             </div>
                         </div>
                     </div>

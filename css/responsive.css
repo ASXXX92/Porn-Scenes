@@ -1,5 +1,5 @@
 @media screen and (max-width: 1300px) {
-      .logo-search-box{
+    .logo-search-box{
         display: flex !important;
         flex-direction: column !important;
         justify-content: center;
@@ -27,6 +27,20 @@
                     position: absolute; top: 0; right: 0;
                     width: 130px;
                     height: 100%;
+                }
+            }
+        }
+    }
+    .inputs-box{
+        form{
+            .scene-timing-box{
+                div{
+                    label{
+                        span{
+                            font-weight: 100;
+                            font-size: 15px;
+                        }
+                    }
                 }
             }
         }
@@ -96,6 +110,23 @@
                     position: absolute; top: 0; right: 0;
                     width: 20% !important;
                     height: 100%;
+                }
+            }
+        }
+    }
+}
+
+@media screen and (max-width: 991px) {
+    .inputs-box{
+        form{
+            .scene-timing-box{
+                div{
+                    label{
+                        span{
+                            font-weight: 100;
+                            font-size: 20px;
+                        }
+                    }
                 }
             }
         }
